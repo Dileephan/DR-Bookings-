@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#130b1c"/>
+      <stop offset="60%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#130b1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <rect width="600" height="900" fill="url(#glow)"/>
+  <rect x="24" y="24" width="552" height="852" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <text x="300" y="76" text-anchor="middle" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="4">MALAYALAM · SCI-FI COMEDY</text>
+  <ellipse cx="300" cy="300" rx="180" ry="62" transform="rotate(-24 300 300)" fill="none" stroke="#22D3EE" stroke-width="2"/><ellipse cx="300" cy="300" rx="180" ry="62" transform="rotate(24 300 300)" fill="none" stroke="#8B5CF6" stroke-width="2"/><circle cx="300" cy="300" r="52" fill="#8B5CF6" fill-opacity="0.35"/>
+  <line x1="64" y1="600" x2="536" y2="600" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="300" y="662" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="800" letter-spacing="2">COSMIC SAMSON</text>
+  <text x="300" y="712" text-anchor="middle" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="2">SANDEEP PRADEEP · MUKESH · MIYA</text>
+  <text x="300" y="760" text-anchor="middle" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="13" letter-spacing="3">DIRECTED BY ABHIJITH JOSEPH</text>
+  <rect x="195" y="795" width="210" height="36" rx="4" fill="#8B5CF6"/>
+  <text x="300" y="818" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2">NOW SHOWING</text>
+</svg>

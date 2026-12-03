@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#E50914" />
+  <rect x="6" y="10" width="52" height="44" rx="6" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" />
+  <circle cx="13" cy="18" r="2" fill="#FFFFFF" fill-opacity="0.45" />
+  <circle cx="51" cy="18" r="2" fill="#FFFFFF" fill-opacity="0.45" />
+  <circle cx="13" cy="46" r="2" fill="#FFFFFF" fill-opacity="0.45" />
+  <circle cx="51" cy="46" r="2" fill="#FFFFFF" fill-opacity="0.45" />
+  <text
+    x="32"
+    y="40"
+    text-anchor="middle"
+    font-family="Outfit, Inter, Arial, sans-serif"
+    font-weight="800"
+    font-size="25"
+    letter-spacing="-1"
+    fill="#FFFFFF"
+  >DR</text>
+</svg>

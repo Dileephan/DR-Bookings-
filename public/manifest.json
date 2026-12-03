@@ -1,0 +1,16 @@
+{
+  "name": "DR Bookings",
+  "short_name": "DR Bookings",
+  "description": "Smart Movie Ticket Booking and Theatre Management Platform across Tamil Nadu & India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090B",
+  "theme_color": "#E50914",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

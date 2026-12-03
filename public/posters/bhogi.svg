@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#1c0f08"/>
+      <stop offset="60%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#1c0f08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <rect width="600" height="900" fill="url(#glow)"/>
+  <rect x="24" y="24" width="552" height="852" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <text x="300" y="76" text-anchor="middle" fill="#FBBF24" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="4">TELUGU / TAMIL · PERIOD ACTION</text>
+  <path d="M300 130 C390 250 430 340 300 490 C170 340 210 250 300 130 Z" fill="#EA580C" fill-opacity="0.22" stroke="#EA580C" stroke-width="2.5"/><path d="M300 210 C345 290 365 350 300 450 C235 350 255 290 300 210 Z" fill="#FBBF24" fill-opacity="0.24" stroke="#FBBF24" stroke-width="1.5"/>
+  <line x1="64" y1="600" x2="536" y2="600" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="300" y="662" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="800" letter-spacing="2">BHOGI</text>
+  <text x="300" y="712" text-anchor="middle" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="2">SHARWANAND · ANUPAMA PARAMESWARAN</text>
+  <text x="300" y="760" text-anchor="middle" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="13" letter-spacing="3">DIRECTED BY SAMPATH NANDI</text>
+  <rect x="195" y="795" width="210" height="36" rx="4" fill="#EA580C"/>
+  <text x="300" y="818" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2">NOW SHOWING</text>
+</svg>

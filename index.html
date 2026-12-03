@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DR Bookings – Movie Ticket Booking</title>
+    <meta
+      name="description"
+      content="DR Bookings is a smart Tamil Nadu and pan-Indian cinema ticket booking platform with 38-district location discovery, interactive 3D cinema seat view, server-side seat locking, and Google Maps theatre navigation."
+    />
+    <meta property="og:title" content="DR Bookings – Movie Ticket Booking" />
+    <meta
+      property="og:description"
+      content="Book current December 2026 releases across Tamil Nadu districts with interactive 3D seat perspective, atomic seat locking, and Light/Dark theme support."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved =
+            localStorage.getItem('drbookings_theme') ||
+            localStorage.getItem('cinebook_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 dark:bg-[#09090B] dark:text-zinc-100 antialiased transition-colors duration-200 selection:bg-[#E50914] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

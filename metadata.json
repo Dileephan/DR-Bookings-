@@ -1,0 +1,6 @@
+{
+  "name": "DR Bookings",
+  "description": "Smart Movie Ticket Booking and Theatre Management Platform for Indian Cinema.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
